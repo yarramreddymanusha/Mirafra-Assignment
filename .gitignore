@@ -27,3 +27,6 @@ Thumbs.db
 .vscode/
 .idea/
 graphify-out/
+.specify/
+.agents/skills/graphify/
+specs/001-meeting-room-booking/
