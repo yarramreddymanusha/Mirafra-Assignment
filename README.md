@@ -73,7 +73,7 @@ The system is structured as a modular monolith with three runtime tiers (also de
 
 ```bash
 git clone https://github.com/yarramreddymanusha/Mirafra-Assignment
-cd Meeting_Room_Booking_System
+cd Mirafra-Assignment
 ```
 
 ### 2. Configure Environment Variables
