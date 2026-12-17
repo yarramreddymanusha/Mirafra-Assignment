@@ -72,7 +72,7 @@ The system is structured as a modular monolith with three runtime tiers (also de
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yarramreddymanusha/Meeting_Room_Booking_System.git
+git clone https://github.com/yarramreddymanusha/Mirafra-Assignment
 cd Meeting_Room_Booking_System
 ```
 
